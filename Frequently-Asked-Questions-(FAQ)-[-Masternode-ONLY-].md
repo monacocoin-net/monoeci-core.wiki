@@ -1,4 +1,4 @@
-_[French version here](https://github.com/monoeci-project/monoeci-core/new/master/monoeci-docs/Foire-Aux-Questions-(F.A.Q))_
+_[French version here](https://github.com/monacocoin-net/monoeci-core/wiki/Foire-Aux-Questions-(F.A.Q)-%5B-Masternode-SEULEMENT-%5D)_
 
 ## First of all watch your status on tool.monoeci.io (the status of your wallet may have bugs)
 
